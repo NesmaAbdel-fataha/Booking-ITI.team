@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+nav {
+    background: #2d9cdb;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+
+.doctor-details{
+margin-top: 50px;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+#doctorImg{
+     width: 300px;
+    height: 300px;
+    /* border-radius: 50%; */
+    margin-bottom: 10px;
+}
+.back{
+  margin-block: 40px;
+}
+.btn-back{
+    
+    text-decoration: none;
+    padding: 20px;
+/* border: none; */
+
+border-radius: 10px;
+background-color:#2d9cdb ;
+color :white;
+/* cursor: pointer; */
+font-weight: bold;
+}
+.btn-appo{
+    text-decoration: none;
+    /* color: #2d9cdb; */
+    background-color: #aaa;
+    font-weight: bold;
+     padding: 20px;
+}
+.btn-appo:hover{
+ background-color: #2d9cdb;
+    color: white;
+}
+p{
+    font-weight: 700;
+    padding: 10px;
+}
+button{
+    margin-top: 10px;
+    padding: 10px;
+    width: 400px;
+    border: none;
+    border-radius: 6px;
+    background: #27ae60;
+    color: white;
+    cursor: pointer;
+}

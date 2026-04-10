@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Booking</title>
+    <link rel="icon" href="media/0dd2e79b2354306493765a4e95441f31.jpg">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+   <nav class="navbar">
+    <div>
+        <div class="logo">DocBook</div>
+        <a href="#">
+            <img src="media/0dd2e79b2354306493765a4e95441f31.jpg (1).jpeg" width="100px" height="100px" style="border-radius: 50px;">
+        </a>
+    </div>
+        <ul>
+            <li><a href="/login.html">Login </a></li>
+            <li><a href="/sigUp.html">Registeration</a></li>
+            <li><a class="bookbtnn" href="appointments.html">Appointments</a></li>
+        </ul>
+   </nav>
+
+<div class="search">
+    <input type="text" id="search" placeholder="search for doctor">
+</div>
+
+<section class="hero">
+    <h1>
+        Book Your Doctor Easily
+    </h1>
+    <p> find the best doctors and book appointments in minutes</p>
+</section>
+<section class="container" id="doctorsContainer">
+    <!-- Doctors will appear here -->
+</section>
+<div class="buttons">
+<button class="bookbtnn" onclick="openPage()">my Appointment</button>
+    <button id="favs">MY Favorites</button>
+</div>
+
+    <script src="index.js"></script>
+</body>
+</html>
